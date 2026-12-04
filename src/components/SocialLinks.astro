@@ -46,7 +46,10 @@ const PLATFORM_META: Record<SocialLink['platform'], PlatformMeta> = {
 ---
 
 {links.length > 0 && (
-  <section aria-labelledby="social-links-heading" class="w-full max-w-2xl px-4 mx-auto mb-14">
+  <section
+    aria-labelledby="social-links-heading"
+    class="w-full max-w-2xl px-4 mx-auto mb-14"
+  >
     <div class="flex flex-col gap-3.5 sm:flex-row sm:flex-wrap sm:justify-center">
       {links.map((link) => {
         const meta = PLATFORM_META[link.platform];
@@ -76,7 +79,12 @@ const PLATFORM_META: Record<SocialLink['platform'], PlatformMeta> = {
                 meta.badgeClass,
               ]}
             >
-              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <svg
+                class="w-5 h-5"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
                 <path
                   d={meta.d}
                   fill-rule={meta.fillRule}

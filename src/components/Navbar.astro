@@ -1,6 +1,4 @@
 ---
-import { PROFILE } from '../data/portfolio';
-
 type NavIcon = 'home' | 'contact';
 
 interface NavItem {
@@ -26,14 +24,6 @@ const ICON_PATHS: Record<NavIcon, string[]> = {
 };
 
 const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
-
-const nameParts = PROFILE.name.split(/\s+/).filter(Boolean);
-const initials = nameParts
-  .slice(0, 2)
-  .map((part) => part[0]?.toUpperCase() ?? '')
-  .join('');
-const [firstName = PROFILE.name, ...restNames] = nameParts;
-const remainingName = restNames.join(' ');
 ---
 
 <header class="sticky top-0 z-50 border-b shadow-xs border-slate-200/80 bg-white/85 backdrop-blur-md">

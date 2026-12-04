@@ -16,7 +16,9 @@ import { CONTACT, PROFILE, SOCIAL_LINKS } from '../data/portfolio';
       />
 
       <div class="text-center md:text-left">
-        <h2 class="mb-4 text-2xl font-bold md:text-4xl">{PROFILE.displayName}</h2>
+        <h2 class="mb-4 text-2xl font-bold md:text-4xl">
+          {PROFILE.displayName}
+        </h2>
         <div class="space-y-3 text-base text-gray-700 md:text-lg">
           <p class="font-semibold">{PROFILE.degree}</p>
           <p>{PROFILE.faculty}</p>
@@ -24,11 +26,15 @@ import { CONTACT, PROFILE, SOCIAL_LINKS } from '../data/portfolio';
           <div class="pt-4 space-y-1">
             <p>
               <span class="font-bold">Tel:</span>{' '}
-              <a href={CONTACT.telHref} class="hover:underline">{CONTACT.telDisplay}</a>
+              <a href={CONTACT.telHref} class="hover:underline">
+                {CONTACT.telDisplay}
+              </a>
             </p>
             <p>
               <span class="font-bold">Email:</span>{' '}
-              <a href={`mailto:${CONTACT.email}`} class="hover:underline">{CONTACT.email}</a>
+              <a href={`mailto:${CONTACT.email}`} class="hover:underline">
+                {CONTACT.email}
+              </a>
             </p>
             <p>
               <span class="font-bold">Line ID:</span> {CONTACT.lineId}
